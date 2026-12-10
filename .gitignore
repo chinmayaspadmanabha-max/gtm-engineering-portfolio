@@ -1,0 +1,13 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+*secret*
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
