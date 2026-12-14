@@ -28,3 +28,7 @@ A free HubSpot CRM set up for Honey Money, a fictional payroll platform for US s
 
 ## Next
 Day 2: buyer titles and how to find the decision maker at these businesses.
+
+
+## Certifications
+- [HubSpot Sales Hub Software](certifications/hubspot-sales-hub-software.png), issued 10 Dec 2026, valid to 9 Jan 2028
