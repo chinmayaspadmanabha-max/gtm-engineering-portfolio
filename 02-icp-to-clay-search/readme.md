@@ -52,6 +52,10 @@ My Day 1 target was small hourly-workforce businesses. They have no clear decisi
 
 \- hubspot-company-record.png: one imported record
 
+\- icp.md: the written ICP, ranked signals and buyer titles
+
+\- one-page-pitch.md: the pitch an SDR would keep open on a call
+
 
 
 \## Privacy
@@ -63,4 +67,8 @@ No contact names, emails, recruiter names or personal LinkedIn links are in this
 \## Next
 
 Day 3: a written ICP document.
+
+
+
+
 
